@@ -1,25 +1,73 @@
 {
   "source": "https://www.predictz.com/",
-  "scraped_at": "2026-12-03T02:51:49.333Z",
+  "scraped_at": "2026-12-04T04:40:10.564Z",
   "timezone": "Asia/Yangon",
   "today": {
     "day": "today",
-    "date": "2026-12-03",
-    "label": "www.predictz.com",
-    "pageUrl": "https://www.predictz.com/predictions/",
-    "count": 0,
-    "tips": []
-  },
-  "tomorrow": {
-    "day": "tomorrow",
     "date": "2026-12-04",
-    "label": "Football Tips Tomorrow - Friday, December 4th, 2026",
-    "pageUrl": "https://www.predictz.com/predictions/tomorrow/",
-    "count": 108,
+    "label": "Football Tips Today - Friday, December 4th, 2026",
+    "pageUrl": "https://www.predictz.com/predictions/",
+    "count": 107,
     "tips": [
       {
+        "id": "1225535",
+        "day": "today",
+        "date": "2026-12-04",
+        "league": "England FA Cup",
+        "homeTeam": "Wimborne Town",
+        "awayTeam": "Bradford",
+        "match": "Wimborne Town v Bradford",
+        "prediction": "Away 1-3",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [],
+        "awayForm": [
+          "L",
+          "D",
+          "W",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225535/"
+      },
+      {
+        "id": "1225594",
+        "day": "today",
+        "date": "2026-12-04",
+        "league": "England FA Cup",
+        "homeTeam": "Wycombe",
+        "awayTeam": "Milton Keynes Dons",
+        "match": "Wycombe v Milton Keynes Dons",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "120",
+          "draw": "250",
+          "away": "210"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "D",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225594/"
+      },
+      {
         "id": "1200062",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "England Championship",
         "homeTeam": "Sheff Utd",
@@ -50,7 +98,7 @@
       },
       {
         "id": "1209524",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "England National League",
         "homeTeam": "Wealdstone",
@@ -81,7 +129,7 @@
       },
       {
         "id": "1195883",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Scotland Championship",
         "homeTeam": "Livingston",
@@ -112,7 +160,7 @@
       },
       {
         "id": "1196239",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Scotland League Two",
         "homeTeam": "Dumbarton",
@@ -143,7 +191,7 @@
       },
       {
         "id": "1205928",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Wales Cymru Premier",
         "homeTeam": "Connahs Quay",
@@ -174,7 +222,7 @@
       },
       {
         "id": "1205933",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Wales Cymru Premier",
         "homeTeam": "Trefelin BGC",
@@ -205,7 +253,7 @@
       },
       {
         "id": "1199755",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Northern Ireland Premier League",
         "homeTeam": "Limavady United",
@@ -236,7 +284,7 @@
       },
       {
         "id": "1202688",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Spain La Liga",
         "homeTeam": "Alaves",
@@ -267,7 +315,7 @@
       },
       {
         "id": "1204960",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Bundesliga",
         "homeTeam": "Bayern Munich",
@@ -298,7 +346,7 @@
       },
       {
         "id": "1205283",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany 2. Bundesliga",
         "homeTeam": "Arminia Bielefeld",
@@ -329,7 +377,7 @@
       },
       {
         "id": "1205282",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany 2. Bundesliga",
         "homeTeam": "Cottbus",
@@ -360,7 +408,7 @@
       },
       {
         "id": "1207132",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany 3. Liga",
         "homeTeam": "MSV Duisburg",
@@ -391,7 +439,7 @@
       },
       {
         "id": "1207542",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Regionalliga North",
         "homeTeam": "Lubeck",
@@ -422,7 +470,7 @@
       },
       {
         "id": "1207832",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Regionalliga Northeast",
         "homeTeam": "Hertha Berlin II",
@@ -453,7 +501,7 @@
       },
       {
         "id": "1207836",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Regionalliga Northeast",
         "homeTeam": "Luckenwalde",
@@ -484,7 +532,7 @@
       },
       {
         "id": "1207835",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Regionalliga Northeast",
         "homeTeam": "Magdeburg II",
@@ -515,7 +563,7 @@
       },
       {
         "id": "1211538",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Regionalliga West",
         "homeTeam": "Bonner",
@@ -546,7 +594,7 @@
       },
       {
         "id": "1211541",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Regionalliga West",
         "homeTeam": "FC Schalke 04 II",
@@ -577,7 +625,7 @@
       },
       {
         "id": "1211539",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Regionalliga West",
         "homeTeam": "Westfalia Rhynern",
@@ -608,7 +656,7 @@
       },
       {
         "id": "1209138",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Germany Regionalliga Bayern",
         "homeTeam": "SC Eltersdorf",
@@ -639,7 +687,7 @@
       },
       {
         "id": "1215992",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Italy Serie C",
         "homeTeam": "Audace Cerignola",
@@ -670,7 +718,7 @@
       },
       {
         "id": "1215975",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Italy Serie C",
         "homeTeam": "Livorno",
@@ -701,7 +749,7 @@
       },
       {
         "id": "1215978",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Italy Serie C",
         "homeTeam": "Pro Vercelli",
@@ -732,7 +780,7 @@
       },
       {
         "id": "1191455",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Italy Serie A",
         "homeTeam": "Bologna",
@@ -763,7 +811,7 @@
       },
       {
         "id": "1213839",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Italy Serie B",
         "homeTeam": "Pisa",
@@ -794,7 +842,7 @@
       },
       {
         "id": "1192661",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "France Ligue 1",
         "homeTeam": "Toulouse",
@@ -825,7 +873,7 @@
       },
       {
         "id": "1192976",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "France Ligue 2",
         "homeTeam": "Annecy",
@@ -856,7 +904,7 @@
       },
       {
         "id": "1192973",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "France Ligue 2",
         "homeTeam": "Boulogne",
@@ -887,7 +935,7 @@
       },
       {
         "id": "1192971",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "France Ligue 2",
         "homeTeam": "Clermont Foot",
@@ -918,7 +966,7 @@
       },
       {
         "id": "1192972",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "France Ligue 2",
         "homeTeam": "Dijon",
@@ -949,7 +997,7 @@
       },
       {
         "id": "1192969",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "France Ligue 2",
         "homeTeam": "Grenoble",
@@ -980,7 +1028,7 @@
       },
       {
         "id": "1192968",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "France Ligue 2",
         "homeTeam": "Montpellier",
@@ -1011,7 +1059,7 @@
       },
       {
         "id": "1191993",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Netherlands Eredivisie",
         "homeTeam": "Telstar",
@@ -1042,7 +1090,7 @@
       },
       {
         "id": "1192338",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Netherlands Eerste Divisie",
         "homeTeam": "Helmond Sport",
@@ -1073,7 +1121,7 @@
       },
       {
         "id": "1192339",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Netherlands Eerste Divisie",
         "homeTeam": "MVV Maastricht",
@@ -1082,9 +1130,9 @@
         "prediction": "Home 1-0",
         "predictionSide": "home",
         "odds": {
-          "home": "101",
-          "draw": "280",
-          "away": "230"
+          "home": null,
+          "draw": null,
+          "away": null
         },
         "homeForm": [
           "L",
@@ -1104,7 +1152,7 @@
       },
       {
         "id": "1192336",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Netherlands Eerste Divisie",
         "homeTeam": "RKC Waalwijk",
@@ -1135,7 +1183,7 @@
       },
       {
         "id": "1192341",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Netherlands Eerste Divisie",
         "homeTeam": "TOP Oss",
@@ -1166,7 +1214,7 @@
       },
       {
         "id": "1192342",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Netherlands Eerste Divisie",
         "homeTeam": "Vitesse",
@@ -1197,7 +1245,7 @@
       },
       {
         "id": "1201777",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Austria Bundesliga",
         "homeTeam": "CSR Altach",
@@ -1228,7 +1276,7 @@
       },
       {
         "id": "1198584",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Belgium First Division B",
         "homeTeam": "Jeugd KAA Gent B",
@@ -1259,7 +1307,7 @@
       },
       {
         "id": "1198587",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Belgium First Division B",
         "homeTeam": "RFC Liege",
@@ -1290,7 +1338,7 @@
       },
       {
         "id": "1193269",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Bulgaria First League",
         "homeTeam": "Slavia Sofia",
@@ -1299,7 +1347,7 @@
         "prediction": "Draw 0-0",
         "predictionSide": "draw",
         "odds": {
-          "home": "140",
+          "home": "135",
           "draw": "210",
           "away": "210"
         },
@@ -1321,7 +1369,7 @@
       },
       {
         "id": "1213267",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Croatia 2.HNL",
         "homeTeam": "NK Hrvace",
@@ -1352,7 +1400,7 @@
       },
       {
         "id": "1213272",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Croatia 2.HNL",
         "homeTeam": "Kustosija",
@@ -1383,7 +1431,7 @@
       },
       {
         "id": "1208396",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Czech First League",
         "homeTeam": "Pardubice",
@@ -1414,7 +1462,7 @@
       },
       {
         "id": "1193889",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Denmark 1st Division",
         "homeTeam": "Aarhus Fremad",
@@ -1445,7 +1493,7 @@
       },
       {
         "id": "1193890",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Denmark 1st Division",
         "homeTeam": "Kolding IF",
@@ -1456,7 +1504,7 @@
         "odds": {
           "home": "105",
           "draw": "270",
-          "away": "210"
+          "away": "220"
         },
         "homeForm": [
           "L",
@@ -1476,7 +1524,7 @@
       },
       {
         "id": "1198798",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Montenegro First League",
         "homeTeam": "Mladost",
@@ -1507,7 +1555,7 @@
       },
       {
         "id": "1198796",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Montenegro First League",
         "homeTeam": "Jezero",
@@ -1538,7 +1586,7 @@
       },
       {
         "id": "1198831",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Montenegro Second League",
         "homeTeam": "Kom",
@@ -1569,7 +1617,7 @@
       },
       {
         "id": "1172249",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Norway Eliteserien",
         "homeTeam": "Molde",
@@ -1600,7 +1648,7 @@
       },
       {
         "id": "1193492",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Poland Ekstraklasa",
         "homeTeam": "Wieczysta Krakow",
@@ -1631,7 +1679,7 @@
       },
       {
         "id": "1193485",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Poland Ekstraklasa",
         "homeTeam": "Zaglebie Lubin",
@@ -1662,7 +1710,7 @@
       },
       {
         "id": "1204353",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Portugal Primeira Liga",
         "homeTeam": "Sporting Lisbon",
@@ -1693,7 +1741,7 @@
       },
       {
         "id": "1204659",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Portugal Liga Portugal 2",
         "homeTeam": "Leixoes",
@@ -1724,7 +1772,7 @@
       },
       {
         "id": "1199523",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Russia Premier League",
         "homeTeam": "Dynamo Makhachkala",
@@ -1755,7 +1803,7 @@
       },
       {
         "id": "1206677",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Russia FNL",
         "homeTeam": "Spartak Kostroma",
@@ -1786,7 +1834,7 @@
       },
       {
         "id": "1197842",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Slovenia PrvaLiga",
         "homeTeam": "Aluminij",
@@ -1817,7 +1865,7 @@
       },
       {
         "id": "1195450",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Switzerland Challenge League",
         "homeTeam": "Stade Nyonnais",
@@ -1848,7 +1896,7 @@
       },
       {
         "id": "1208092",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Turkey Super Lig",
         "homeTeam": "Galatasaray",
@@ -1879,7 +1927,7 @@
       },
       {
         "id": "1204031",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Ukraine UPL",
         "homeTeam": "Shakhtar Donetsk",
@@ -1910,7 +1958,7 @@
       },
       {
         "id": "1206142",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Ukraine Persha Liga",
         "homeTeam": "Metalist Kharkiv",
@@ -1940,39 +1988,8 @@
         "url": "https://www.predictz.com/predictions/ukraine/persha-liga/1206142/"
       },
       {
-        "id": "1224478",
-        "day": "tomorrow",
-        "date": "2026-12-04",
-        "league": "Bolivia Primera Division",
-        "homeTeam": "Aurora",
-        "awayTeam": "Independiente Petrolero",
-        "match": "Aurora v Independiente Petrolero",
-        "prediction": "Home 1-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "D",
-          "D",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "L",
-          "D",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/bolivia/primera-division/1224478/"
-      },
-      {
         "id": "1213501",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Paraguay Primera Division",
         "homeTeam": "Olimpia",
@@ -2003,7 +2020,7 @@
       },
       {
         "id": "1213500",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Paraguay Primera Division",
         "homeTeam": "Club Guarani",
@@ -2033,39 +2050,8 @@
         "url": "https://www.predictz.com/predictions/paraguay/primera-division/1213500/"
       },
       {
-        "id": "1226537",
-        "day": "tomorrow",
-        "date": "2026-12-04",
-        "league": "Mexico Liga MX",
-        "homeTeam": "Monterrey",
-        "awayTeam": "Guadalajara",
-        "match": "Monterrey v Guadalajara",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": "145",
-          "draw": "225",
-          "away": "182"
-        },
-        "homeForm": [
-          "L",
-          "W",
-          "W",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "W",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/mexico/la-division-finals/1226537/"
-      },
-      {
         "id": "1224711",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Armenia Premier League",
         "homeTeam": "Syunik",
@@ -2096,7 +2082,7 @@
       },
       {
         "id": "1224712",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Armenia Premier League",
         "homeTeam": "BKMA",
@@ -2127,7 +2113,7 @@
       },
       {
         "id": "1218707",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Azerbaijan Premier League",
         "homeTeam": "Zira",
@@ -2158,7 +2144,7 @@
       },
       {
         "id": "1226134",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Bahrain Premier League",
         "homeTeam": "Al Khalidiyah",
@@ -2189,7 +2175,7 @@
       },
       {
         "id": "1226133",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Bahrain Premier League",
         "homeTeam": "Al Rifaa",
@@ -2220,7 +2206,7 @@
       },
       {
         "id": "1176876",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Georgia Erovnuli Liga",
         "homeTeam": "Dila Gori",
@@ -2251,7 +2237,7 @@
       },
       {
         "id": "1176877",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Georgia Erovnuli Liga",
         "homeTeam": "FC Meshakhte Tkibuli",
@@ -2282,7 +2268,7 @@
       },
       {
         "id": "1219333",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Indonesia Liga 1",
         "homeTeam": "Bali United",
@@ -2313,7 +2299,7 @@
       },
       {
         "id": "1219334",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Indonesia Liga 1",
         "homeTeam": "Persik Kediri",
@@ -2344,7 +2330,7 @@
       },
       {
         "id": "1219335",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Indonesia Liga 1",
         "homeTeam": "Bhayangkara Surabaya United",
@@ -2375,7 +2361,7 @@
       },
       {
         "id": "1219336",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Indonesia Liga 1",
         "homeTeam": "Dewa United",
@@ -2406,7 +2392,7 @@
       },
       {
         "id": "1224010",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "India Super League",
         "homeTeam": "Odisha",
@@ -2437,7 +2423,7 @@
       },
       {
         "id": "1224011",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "India Super League",
         "homeTeam": "East Bengal",
@@ -2468,7 +2454,7 @@
       },
       {
         "id": "1225369",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Iran Pro League",
         "homeTeam": "Nassaji Mazandaran",
@@ -2499,7 +2485,7 @@
       },
       {
         "id": "1225370",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Iran Pro League",
         "homeTeam": "Mes Shahr-e Babak",
@@ -2530,7 +2516,7 @@
       },
       {
         "id": "1225371",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Iran Pro League",
         "homeTeam": "Persepolis",
@@ -2561,7 +2547,7 @@
       },
       {
         "id": "1225372",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Iran Pro League",
         "homeTeam": "Aluminium Arak",
@@ -2592,7 +2578,7 @@
       },
       {
         "id": "1222603",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Japan J-League",
         "homeTeam": "FC Tokyo",
@@ -2623,7 +2609,7 @@
       },
       {
         "id": "1225451",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Jordan Pro League",
         "homeTeam": "Ramtha",
@@ -2654,7 +2640,7 @@
       },
       {
         "id": "1225452",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Jordan Pro League",
         "homeTeam": "Al Faysali",
@@ -2685,7 +2671,7 @@
       },
       {
         "id": "1213559",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Malaysia Super League",
         "homeTeam": "Kelantan Red Warrior",
@@ -2716,7 +2702,7 @@
       },
       {
         "id": "1226176",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Oman Professional League",
         "homeTeam": "Samail",
@@ -2746,8 +2732,39 @@
         "url": "https://www.predictz.com/predictions/oman/professional-league/1226176/"
       },
       {
+        "id": "1218415",
+        "day": "today",
+        "date": "2026-12-04",
+        "league": "Qatar Stars League",
+        "homeTeam": "Al Ahli",
+        "awayTeam": "Al Duhail",
+        "match": "Al Ahli v Al Duhail",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/qatar/stars-league/1218415/"
+      },
+      {
         "id": "1225655",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Qatar Stars League",
         "homeTeam": "Al Shahaniya",
@@ -2778,7 +2795,7 @@
       },
       {
         "id": "1214299",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Saudi Arabia Professional League",
         "homeTeam": "Neom SC",
@@ -2809,7 +2826,7 @@
       },
       {
         "id": "1214296",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Saudi Arabia Professional League",
         "homeTeam": "Al Khaleej",
@@ -2840,7 +2857,7 @@
       },
       {
         "id": "1214294",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Saudi Arabia Professional League",
         "homeTeam": "Al Ahli Jeddah",
@@ -2871,7 +2888,7 @@
       },
       {
         "id": "1214292",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Saudi Arabia Professional League",
         "homeTeam": "Al Nassr",
@@ -2880,9 +2897,9 @@
         "prediction": "Draw 2-2",
         "predictionSide": "draw",
         "odds": {
-          "home": "140",
-          "draw": "275",
-          "away": "145"
+          "home": "130",
+          "draw": "280",
+          "away": "150"
         },
         "homeForm": [
           "W",
@@ -2902,7 +2919,7 @@
       },
       {
         "id": "1212702",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Thailand League 1",
         "homeTeam": "Rayong",
@@ -2933,7 +2950,7 @@
       },
       {
         "id": "1224125",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "United Arab Emirates Pro League",
         "homeTeam": "Ajman",
@@ -2964,7 +2981,7 @@
       },
       {
         "id": "1224124",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "United Arab Emirates Pro League",
         "homeTeam": "Al Nas",
@@ -2995,7 +3012,7 @@
       },
       {
         "id": "1219930",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Vietnam V League",
         "homeTeam": "Ho Chi Minh City",
@@ -3026,7 +3043,7 @@
       },
       {
         "id": "1225283",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Algeria Ligue 1",
         "homeTeam": "Biskra",
@@ -3057,7 +3074,7 @@
       },
       {
         "id": "1225282",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Algeria Ligue 1",
         "homeTeam": "ES Setif",
@@ -3088,7 +3105,7 @@
       },
       {
         "id": "1225276",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Algeria Ligue 1",
         "homeTeam": "MB Rouissat",
@@ -3119,7 +3136,7 @@
       },
       {
         "id": "1223381",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Nigeria NPFL",
         "homeTeam": "Kun Khalifat",
@@ -3150,7 +3167,7 @@
       },
       {
         "id": "1214982",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "South Africa Premiership",
         "homeTeam": "Marumo Gallants",
@@ -3180,39 +3197,8 @@
         "url": "https://www.predictz.com/predictions/south-africa/premiership/1214982/"
       },
       {
-        "id": "1214767",
-        "day": "tomorrow",
-        "date": "2026-12-04",
-        "league": "Tanzania Premier League",
-        "homeTeam": "Simba",
-        "awayTeam": "Dodoma",
-        "match": "Simba v Dodoma",
-        "prediction": "Home 3-1",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "D",
-          "D",
-          "D"
-        ],
-        "url": "https://www.predictz.com/predictions/tanzania/premier-league/1214767/"
-      },
-      {
         "id": "1214769",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Tanzania Premier League",
         "homeTeam": "TRA United",
@@ -3242,39 +3228,8 @@
         "url": "https://www.predictz.com/predictions/tanzania/premier-league/1214769/"
       },
       {
-        "id": "1214766",
-        "day": "tomorrow",
-        "date": "2026-12-04",
-        "league": "Tanzania Premier League",
-        "homeTeam": "Young Africans",
-        "awayTeam": "Azam",
-        "match": "Young Africans v Azam",
-        "prediction": "Draw 2-2",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "D",
-          "W",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "W",
-          "W",
-          "W",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/tanzania/premier-league/1214766/"
-      },
-      {
         "id": "1214770",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Tanzania Premier League",
         "homeTeam": "Mbeya City",
@@ -3305,7 +3260,7 @@
       },
       {
         "id": "1167316",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Uganda Premier League",
         "homeTeam": "Kitara",
@@ -3336,7 +3291,7 @@
       },
       {
         "id": "1221272",
-        "day": "tomorrow",
+        "day": "today",
         "date": "2026-12-04",
         "league": "Uganda Premier League",
         "homeTeam": "Maroons",
@@ -3367,5 +3322,2928 @@
       }
     ]
   },
-  "count": 108
+  "tomorrow": {
+    "day": "tomorrow",
+    "date": "2026-12-05",
+    "label": "Football Tips Tomorrow - Saturday, December 5th, 2026",
+    "pageUrl": "https://www.predictz.com/predictions/tomorrow/",
+    "count": 94,
+    "tips": [
+      {
+        "id": "1225600",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Chesterfield",
+        "awayTeam": "Cheltenham",
+        "match": "Chesterfield v Cheltenham",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225600/"
+      },
+      {
+        "id": "1225539",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Colchester",
+        "awayTeam": "Mansfield",
+        "match": "Colchester v Mansfield",
+        "prediction": "Away 1-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "D",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225539/"
+      },
+      {
+        "id": "1225543",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Exeter",
+        "awayTeam": "Stevenage",
+        "match": "Exeter v Stevenage",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "210",
+          "draw": "250",
+          "away": "115"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225543/"
+      },
+      {
+        "id": "1225596",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Grimsby",
+        "awayTeam": "Oldham",
+        "match": "Grimsby v Oldham",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "D",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "D",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225596/"
+      },
+      {
+        "id": "1225538",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Port Vale",
+        "awayTeam": "Leyton Orient",
+        "match": "Port Vale v Leyton Orient",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": "145",
+          "draw": "250",
+          "away": "157"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225538/"
+      },
+      {
+        "id": "1225593",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Reading",
+        "awayTeam": "Stockport",
+        "match": "Reading v Stockport",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "157",
+          "draw": "260",
+          "away": "140"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225593/"
+      },
+      {
+        "id": "1225597",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Rochdale",
+        "awayTeam": "Newport County",
+        "match": "Rochdale v Newport County",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "125",
+          "draw": "250",
+          "away": "182"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225597/"
+      },
+      {
+        "id": "1225595",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Rotherham",
+        "awayTeam": "Bristol Rovers",
+        "match": "Rotherham v Bristol Rovers",
+        "prediction": "Away 1-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "200",
+          "draw": "230",
+          "away": "120"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "D",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225595/"
+      },
+      {
+        "id": "1225536",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Shrewsbury",
+        "awayTeam": "Burton Albion",
+        "match": "Shrewsbury v Burton Albion",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "120",
+          "draw": "225",
+          "away": "210"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225536/"
+      },
+      {
+        "id": "1225599",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Wigan",
+        "awayTeam": "Barnsley",
+        "match": "Wigan v Barnsley",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "120",
+          "draw": "260",
+          "away": "185"
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225599/"
+      },
+      {
+        "id": "1225541",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "York",
+        "awayTeam": "Carlisle",
+        "match": "York v Carlisle",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "D",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225541/"
+      },
+      {
+        "id": "1225537",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Dover Athletic",
+        "awayTeam": "Leicester",
+        "match": "Dover Athletic v Leicester",
+        "prediction": "Away 0-3",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225537/"
+      },
+      {
+        "id": "1225598",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England FA Cup",
+        "homeTeam": "Barrow",
+        "awayTeam": "Kidderminster",
+        "match": "Barrow v Kidderminster",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "D",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/fa-cup/1225598/"
+      },
+      {
+        "id": "1196885",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Premier League",
+        "homeTeam": "Chelsea",
+        "awayTeam": "Liverpool",
+        "match": "Chelsea v Liverpool",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "240",
+          "draw": "280",
+          "away": "100"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196885/"
+      },
+      {
+        "id": "1196887",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Premier League",
+        "homeTeam": "Aston Villa",
+        "awayTeam": "Crystal Palace",
+        "match": "Aston Villa v Crystal Palace",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196887/"
+      },
+      {
+        "id": "1196890",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Premier League",
+        "homeTeam": "Bournemouth",
+        "awayTeam": "Hull",
+        "match": "Bournemouth v Hull",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196890/"
+      },
+      {
+        "id": "1196883",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Premier League",
+        "homeTeam": "Leeds",
+        "awayTeam": "Ipswich",
+        "match": "Leeds v Ipswich",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196883/"
+      },
+      {
+        "id": "1196884",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Premier League",
+        "homeTeam": "Man Utd",
+        "awayTeam": "Coventry",
+        "match": "Man Utd v Coventry",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "L",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196884/"
+      },
+      {
+        "id": "1196881",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Premier League",
+        "homeTeam": "Nottingham Forest",
+        "awayTeam": "Brighton",
+        "match": "Nottingham Forest v Brighton",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "187",
+          "draw": "240",
+          "away": "145"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196881/"
+      },
+      {
+        "id": "1196889",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Premier League",
+        "homeTeam": "Brentford",
+        "awayTeam": "Man City",
+        "match": "Brentford v Man City",
+        "prediction": "Home 3-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "D",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196889/"
+      },
+      {
+        "id": "1200060",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Bolton",
+        "awayTeam": "Blackburn",
+        "match": "Bolton v Blackburn",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": "125",
+          "draw": "250",
+          "away": "185"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "D",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200060/"
+      },
+      {
+        "id": "1200067",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Bristol City",
+        "awayTeam": "Swansea",
+        "match": "Bristol City v Swansea",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": "157",
+          "draw": "240",
+          "away": "150"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200067/"
+      },
+      {
+        "id": "1200065",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Middlesbrough",
+        "awayTeam": "Derby",
+        "match": "Middlesbrough v Derby",
+        "prediction": "Home 4-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "W",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200065/"
+      },
+      {
+        "id": "1200063",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Watford",
+        "awayTeam": "Millwall",
+        "match": "Watford v Millwall",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "200",
+          "draw": "250",
+          "away": "125"
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200063/"
+      },
+      {
+        "id": "1200068",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Cardiff",
+        "awayTeam": "Lincoln City",
+        "match": "Cardiff v Lincoln City",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200068/"
+      },
+      {
+        "id": "1200066",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Charlton",
+        "awayTeam": "Birmingham",
+        "match": "Charlton v Birmingham",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200066/"
+      },
+      {
+        "id": "1200069",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Norwich",
+        "awayTeam": "Wrexham",
+        "match": "Norwich v Wrexham",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200069/"
+      },
+      {
+        "id": "1200058",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Portsmouth",
+        "awayTeam": "West Brom",
+        "match": "Portsmouth v West Brom",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "210",
+          "draw": "230",
+          "away": "125"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200058/"
+      },
+      {
+        "id": "1200064",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Stoke",
+        "awayTeam": "QPR",
+        "match": "Stoke v QPR",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "135",
+          "draw": "240",
+          "away": "175"
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200064/"
+      },
+      {
+        "id": "1200059",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England Championship",
+        "homeTeam": "Wolves",
+        "awayTeam": "Southampton",
+        "match": "Wolves v Southampton",
+        "prediction": "Home 3-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/championship/1200059/"
+      },
+      {
+        "id": "1200567",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England League One",
+        "homeTeam": "Peterborough",
+        "awayTeam": "Oxford Utd",
+        "match": "Peterborough v Oxford Utd",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "155",
+          "draw": "270",
+          "away": "132"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/league-one/1200567/"
+      },
+      {
+        "id": "1201152",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England League Two",
+        "homeTeam": "Tranmere",
+        "awayTeam": "Salford City",
+        "match": "Tranmere v Salford City",
+        "prediction": "Away 1-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "200",
+          "draw": "250",
+          "away": "115"
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/league-two/1201152/"
+      },
+      {
+        "id": "1201045",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England League Two",
+        "homeTeam": "Walsall",
+        "awayTeam": "Crawley Town",
+        "match": "Walsall v Crawley Town",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/league-two/1201045/"
+      },
+      {
+        "id": "1209525",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Barrow",
+        "awayTeam": "Boreham Wood",
+        "match": "Barrow v Boreham Wood",
+        "prediction": "Away 0-3",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209525/"
+      },
+      {
+        "id": "1209526",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Gateshead",
+        "awayTeam": "AFC Hornchurch",
+        "match": "Gateshead v AFC Hornchurch",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "210",
+          "draw": "250",
+          "away": "110"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "L",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209526/"
+      },
+      {
+        "id": "1209527",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Aldershot",
+        "awayTeam": "Forest Green",
+        "match": "Aldershot v Forest Green",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209527/"
+      },
+      {
+        "id": "1209533",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Solihull Moors",
+        "awayTeam": "Eastleigh",
+        "match": "Solihull Moors v Eastleigh",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209533/"
+      },
+      {
+        "id": "1209529",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Southend",
+        "awayTeam": "Harrogate Town",
+        "match": "Southend v Harrogate Town",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": "115",
+          "draw": "270",
+          "away": "180"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209529/"
+      },
+      {
+        "id": "1209532",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Sutton Utd",
+        "awayTeam": "AFC Fylde",
+        "match": "Sutton Utd v AFC Fylde",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "162",
+          "draw": "250",
+          "away": "135"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209532/"
+      },
+      {
+        "id": "1209530",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Tamworth",
+        "awayTeam": "Altrincham",
+        "match": "Tamworth v Altrincham",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "135",
+          "draw": "260",
+          "away": "155"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209530/"
+      },
+      {
+        "id": "1209534",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Worthing",
+        "awayTeam": "Boston Utd",
+        "match": "Worthing v Boston Utd",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209534/"
+      },
+      {
+        "id": "1209531",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League",
+        "homeTeam": "Yeovil",
+        "awayTeam": "Hartlepool",
+        "match": "Yeovil v Hartlepool",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "W",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league/1209531/"
+      },
+      {
+        "id": "1210474",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Bedford Town",
+        "awayTeam": "Morecambe",
+        "match": "Bedford Town v Morecambe",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210474/"
+      },
+      {
+        "id": "1210479",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Brackley Town",
+        "awayTeam": "Marine FC",
+        "match": "Brackley Town v Marine FC",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210479/"
+      },
+      {
+        "id": "1210478",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Chester",
+        "awayTeam": "Oxford City",
+        "match": "Chester v Oxford City",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210478/"
+      },
+      {
+        "id": "1210481",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Harborough Town",
+        "awayTeam": "Scarborough Athletic",
+        "match": "Harborough Town v Scarborough Athletic",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210481/"
+      },
+      {
+        "id": "1210475",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Hednesford Town",
+        "awayTeam": "Darlington",
+        "match": "Hednesford Town v Darlington",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210475/"
+      },
+      {
+        "id": "1210472",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Hereford",
+        "awayTeam": "Hebburn Town",
+        "match": "Hereford v Hebburn Town",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210472/"
+      },
+      {
+        "id": "1210482",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Macclesfield FC",
+        "awayTeam": "Chorley",
+        "match": "Macclesfield FC v Chorley",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "L",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210482/"
+      },
+      {
+        "id": "1210480",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "South Shields",
+        "awayTeam": "Kings Lynn",
+        "match": "South Shields v Kings Lynn",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210480/"
+      },
+      {
+        "id": "1210473",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Southport",
+        "awayTeam": "Merthyr Town",
+        "match": "Southport v Merthyr Town",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210473/"
+      },
+      {
+        "id": "1210477",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Spalding United",
+        "awayTeam": "Buxton",
+        "match": "Spalding United v Buxton",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210477/"
+      },
+      {
+        "id": "1210476",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Spennymoor Town",
+        "awayTeam": "Telford Utd",
+        "match": "Spennymoor Town v Telford Utd",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210476/"
+      },
+      {
+        "id": "1210471",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League North",
+        "homeTeam": "Worksop Town",
+        "awayTeam": "Radcliffe Borough",
+        "match": "Worksop Town v Radcliffe Borough",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-north/1210471/"
+      },
+      {
+        "id": "1211034",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "AFC Totton",
+        "awayTeam": "Maidstone Utd",
+        "match": "AFC Totton v Maidstone Utd",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211034/"
+      },
+      {
+        "id": "1211033",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Chelmsford City",
+        "awayTeam": "Slough Town",
+        "match": "Chelmsford City v Slough Town",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211033/"
+      },
+      {
+        "id": "1211025",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Dagenham and Redbridge",
+        "awayTeam": "Folkestone Invicta",
+        "match": "Dagenham and Redbridge v Folkestone Invicta",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "D",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211025/"
+      },
+      {
+        "id": "1211024",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Ebbsfleet United",
+        "awayTeam": "Torquay",
+        "match": "Ebbsfleet United v Torquay",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211024/"
+      },
+      {
+        "id": "1211023",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Farnborough Town",
+        "awayTeam": "Truro City",
+        "match": "Farnborough Town v Truro City",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211023/"
+      },
+      {
+        "id": "1211028",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Hampton and Richmond",
+        "awayTeam": "Farnham Town",
+        "match": "Hampton and Richmond v Farnham Town",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211028/"
+      },
+      {
+        "id": "1211031",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Horsham",
+        "awayTeam": "Weston Super Mare",
+        "match": "Horsham v Weston Super Mare",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211031/"
+      },
+      {
+        "id": "1211029",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Maidenhead Utd",
+        "awayTeam": "Braintree Town",
+        "match": "Maidenhead Utd v Braintree Town",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "D",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "L",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211029/"
+      },
+      {
+        "id": "1211032",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Tonbridge Angels",
+        "awayTeam": "Dorking Wanderers",
+        "match": "Tonbridge Angels v Dorking Wanderers",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211032/"
+      },
+      {
+        "id": "1211027",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "England National League South",
+        "homeTeam": "Walton and Hersham",
+        "awayTeam": "Billericay Town",
+        "match": "Walton and Hersham v Billericay Town",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/england/national-league-south/1211027/"
+      },
+      {
+        "id": "1195598",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Scotland Premiership",
+        "homeTeam": "Aberdeen",
+        "awayTeam": "Dundee Utd",
+        "match": "Aberdeen v Dundee Utd",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": "115",
+          "draw": "280",
+          "away": "182"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "W",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/scotland/premiership/1195598/"
+      },
+      {
+        "id": "1195596",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Scotland Premiership",
+        "homeTeam": "Celtic",
+        "awayTeam": "St Johnstone",
+        "match": "Celtic v St Johnstone",
+        "prediction": "Home 3-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/scotland/premiership/1195596/"
+      },
+      {
+        "id": "1195599",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Scotland Premiership",
+        "homeTeam": "Dundee",
+        "awayTeam": "Falkirk",
+        "match": "Dundee v Falkirk",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "170",
+          "draw": "260",
+          "away": "130"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/scotland/premiership/1195599/"
+      },
+      {
+        "id": "1195595",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Scotland Premiership",
+        "homeTeam": "Motherwell",
+        "awayTeam": "Kilmarnock",
+        "match": "Motherwell v Kilmarnock",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/scotland/premiership/1195595/"
+      },
+      {
+        "id": "1195600",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Scotland Premiership",
+        "homeTeam": "St Mirren",
+        "awayTeam": "Hearts",
+        "match": "St Mirren v Hearts",
+        "prediction": "Away 0-3",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/scotland/premiership/1195600/"
+      },
+      {
+        "id": "1202685",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Spain La Liga",
+        "homeTeam": "Racing Santander",
+        "awayTeam": "Deportivo La Coruna",
+        "match": "Racing Santander v Deportivo La Coruna",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "135",
+          "draw": "270",
+          "away": "180"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202685/"
+      },
+      {
+        "id": "1202680",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Spain La Liga",
+        "homeTeam": "Rayo Vallecano",
+        "awayTeam": "Levante",
+        "match": "Rayo Vallecano v Levante",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "D",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202680/"
+      },
+      {
+        "id": "1202681",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Spain La Liga",
+        "homeTeam": "Villarreal",
+        "awayTeam": "Real Sociedad",
+        "match": "Villarreal v Real Sociedad",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202681/"
+      },
+      {
+        "id": "1202679",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Spain La Liga",
+        "homeTeam": "Barcelona",
+        "awayTeam": "Celta Vigo",
+        "match": "Barcelona v Celta Vigo",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "D",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202679/"
+      },
+      {
+        "id": "1204959",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Germany Bundesliga",
+        "homeTeam": "Augsburg",
+        "awayTeam": "FC Koln",
+        "match": "Augsburg v FC Koln",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "100",
+          "draw": "300",
+          "away": "230"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "L",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/germany/bundesliga/1204959/"
+      },
+      {
+        "id": "1204962",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Germany Bundesliga",
+        "homeTeam": "Bayer Leverkusen",
+        "awayTeam": "Borussia Monchengladbach",
+        "match": "Bayer Leverkusen v Borussia Monchengladbach",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/germany/bundesliga/1204962/"
+      },
+      {
+        "id": "1204956",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Germany Bundesliga",
+        "homeTeam": "Freiburg",
+        "awayTeam": "Hoffenheim",
+        "match": "Freiburg v Hoffenheim",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/germany/bundesliga/1204956/"
+      },
+      {
+        "id": "1204963",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Germany Bundesliga",
+        "homeTeam": "RB Leipzig",
+        "awayTeam": "Mainz",
+        "match": "RB Leipzig v Mainz",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/germany/bundesliga/1204963/"
+      },
+      {
+        "id": "1204957",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Germany Bundesliga",
+        "homeTeam": "Union Berlin",
+        "awayTeam": "Hamburg",
+        "match": "Union Berlin v Hamburg",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": "150",
+          "draw": "240",
+          "away": "175"
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "L",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/germany/bundesliga/1204957/"
+      },
+      {
+        "id": "1204961",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Germany Bundesliga",
+        "homeTeam": "Eintracht Frankfurt",
+        "awayTeam": "Werder Bremen",
+        "match": "Eintracht Frankfurt v Werder Bremen",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "100",
+          "draw": "280",
+          "away": "230"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/germany/bundesliga/1204961/"
+      },
+      {
+        "id": "1191463",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Italy Serie A",
+        "homeTeam": "Monza",
+        "awayTeam": "Como",
+        "match": "Monza v Como",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-a/1191463/"
+      },
+      {
+        "id": "1191464",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Italy Serie A",
+        "homeTeam": "Frosinone",
+        "awayTeam": "Inter Milan",
+        "match": "Frosinone v Inter Milan",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-a/1191464/"
+      },
+      {
+        "id": "1191462",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Italy Serie A",
+        "homeTeam": "Napoli",
+        "awayTeam": "Lecce",
+        "match": "Napoli v Lecce",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-a/1191462/"
+      },
+      {
+        "id": "1192655",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "France Ligue 1",
+        "homeTeam": "Lille",
+        "awayTeam": "Auxerre",
+        "match": "Lille v Auxerre",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192655/"
+      },
+      {
+        "id": "1192656",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "France Ligue 1",
+        "homeTeam": "Lens",
+        "awayTeam": "Le Havre",
+        "match": "Lens v Le Havre",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "L",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192656/"
+      },
+      {
+        "id": "1192658",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "France Ligue 1",
+        "homeTeam": "Monaco",
+        "awayTeam": "Angers",
+        "match": "Monaco v Angers",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "D",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192658/"
+      },
+      {
+        "id": "1192662",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "France Ligue 1",
+        "homeTeam": "Paris",
+        "awayTeam": "Le Mans",
+        "match": "Paris v Le Mans",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "D",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192662/"
+      },
+      {
+        "id": "1192660",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "France Ligue 1",
+        "homeTeam": "Strasbourg",
+        "awayTeam": "Lorient",
+        "match": "Strasbourg v Lorient",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "100",
+          "draw": "240",
+          "away": "280"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192660/"
+      },
+      {
+        "id": "1191990",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Netherlands Eredivisie",
+        "homeTeam": "Willem II",
+        "awayTeam": "Feyenoord",
+        "match": "Willem II v Feyenoord",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/netherlands/eredivisie/1191990/"
+      },
+      {
+        "id": "1191989",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Netherlands Eredivisie",
+        "homeTeam": "Sparta",
+        "awayTeam": "NEC",
+        "match": "Sparta v NEC",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "210",
+          "draw": "300",
+          "away": "105"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/netherlands/eredivisie/1191989/"
+      },
+      {
+        "id": "1191986",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Netherlands Eredivisie",
+        "homeTeam": "AZ",
+        "awayTeam": "PSV",
+        "match": "AZ v PSV",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "190",
+          "draw": "280",
+          "away": "125"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/netherlands/eredivisie/1191986/"
+      },
+      {
+        "id": "1191988",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Netherlands Eredivisie",
+        "homeTeam": "Fortuna Sittard",
+        "awayTeam": "FC Zwolle",
+        "match": "Fortuna Sittard v FC Zwolle",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "115",
+          "draw": "260",
+          "away": "220"
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "D",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/netherlands/eredivisie/1191988/"
+      },
+      {
+        "id": "1204356",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Portugal Primeira Liga",
+        "homeTeam": "Nacional",
+        "awayTeam": "Benfica",
+        "match": "Nacional v Benfica",
+        "prediction": "Away 0-3",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/portugal/primeira-liga/1204356/"
+      },
+      {
+        "id": "1204354",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Portugal Primeira Liga",
+        "homeTeam": "Santa Clara",
+        "awayTeam": "FC Porto",
+        "match": "Santa Clara v FC Porto",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/portugal/primeira-liga/1204354/"
+      },
+      {
+        "id": "1204352",
+        "day": "tomorrow",
+        "date": "2026-12-05",
+        "league": "Portugal Primeira Liga",
+        "homeTeam": "Braga",
+        "awayTeam": "Arouca",
+        "match": "Braga v Arouca",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/portugal/primeira-liga/1204352/"
+      }
+    ]
+  },
+  "count": 201
 }
