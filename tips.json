@@ -1,6 +1,6 @@
 {
   "source": "https://www.predictz.com/",
-  "scraped_at": "2026-12-23T01:32:30.626Z",
+  "scraped_at": "2026-12-23T10:38:17.358Z",
   "timezone": "Asia/Yangon",
   "today": {
     "day": "today",
@@ -15,7 +15,7 @@
     "date": "2026-12-24",
     "label": "Football Tips Tomorrow - Thursday, December 24th, 2026",
     "pageUrl": "https://www.predictz.com/predictions/tomorrow/",
-    "count": 26,
+    "count": 27,
     "tips": [
       {
         "id": "1212068",
@@ -28,9 +28,9 @@
         "prediction": "Home 3-0",
         "predictionSide": "home",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "2.00",
+          "draw": "3.25",
+          "away": "3.65"
         },
         "homeForm": [
           "L",
@@ -59,9 +59,9 @@
         "prediction": "Draw 2-2",
         "predictionSide": "draw",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.98",
+          "draw": "3.25",
+          "away": "3.70"
         },
         "homeForm": [
           "W",
@@ -80,6 +80,37 @@
         "url": "https://www.predictz.com/predictions/albania/kategoria-superiore/1212070/"
       },
       {
+        "id": "1227008",
+        "day": "tomorrow",
+        "date": "2026-12-24",
+        "league": "Costa Rica Primera Division Playoffs",
+        "homeTeam": "Alajuelense",
+        "awayTeam": "Cartagines",
+        "match": "Alajuelense v Cartagines",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.10",
+          "draw": "3.00",
+          "away": "3.25"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/costa-rica/rica-primera-division-playoffs/1227008/"
+      },
+      {
         "id": "1219374",
         "day": "tomorrow",
         "date": "2026-12-24",
@@ -90,9 +121,9 @@
         "prediction": "Home 2-0",
         "predictionSide": "home",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.50",
+          "draw": "4.10",
+          "away": "5.30"
         },
         "homeForm": [
           "L",
@@ -214,9 +245,9 @@
         "prediction": "Draw 3-3",
         "predictionSide": "draw",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.92",
+          "draw": "3.40",
+          "away": "3.70"
         },
         "homeForm": [
           "D",
@@ -245,9 +276,9 @@
         "prediction": "Away 0-1",
         "predictionSide": "away",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "3.30",
+          "draw": "3.55",
+          "away": "1.95"
         },
         "homeForm": [
           "L",
@@ -276,9 +307,9 @@
         "prediction": "Away 1-2",
         "predictionSide": "away",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "3.55",
+          "draw": "3.60",
+          "away": "1.86"
         },
         "homeForm": [
           "L",
@@ -307,9 +338,9 @@
         "prediction": "Draw 2-2",
         "predictionSide": "draw",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.55",
+          "draw": "4.35",
+          "away": "4.90"
         },
         "homeForm": [
           "W",
@@ -338,9 +369,9 @@
         "prediction": "Draw 0-0",
         "predictionSide": "draw",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "3.65",
+          "draw": "3.70",
+          "away": "1.87"
         },
         "homeForm": [
           "W",
@@ -617,9 +648,9 @@
         "prediction": "Draw 1-1",
         "predictionSide": "draw",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "3.30",
+          "draw": "2.70",
+          "away": "2.50"
         },
         "homeForm": [
           "L",
@@ -648,9 +679,9 @@
         "prediction": "Draw 0-0",
         "predictionSide": "draw",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "2.78",
+          "draw": "2.95",
+          "away": "2.70"
         },
         "homeForm": [
           "L",
@@ -679,9 +710,9 @@
         "prediction": "Home 3-2",
         "predictionSide": "home",
         "odds": {
-          "home": "175",
-          "draw": "187",
-          "away": "155"
+          "home": "2.75",
+          "draw": "2.75",
+          "away": "2.60"
         },
         "homeForm": [
           "D",
@@ -825,5 +856,5 @@
       }
     ]
   },
-  "count": 26
+  "count": 27
 }
