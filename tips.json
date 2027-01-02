@@ -1,6 +1,6 @@
 {
   "source": "https://www.predictz.com/",
-  "scraped_at": "2027-01-01T17:38:42.344Z",
+  "scraped_at": "2027-01-02T06:55:01.342Z",
   "timezone": "Asia/Yangon",
   "today": {
     "day": "today",
@@ -13,647 +13,89 @@
   "tomorrow": {
     "day": "tomorrow",
     "date": "2027-01-03",
-    "label": "Football Tips Tomorrow - Saturday, January 2nd, 2027",
+    "label": "Football Tips Tomorrow - Sunday, January 3rd, 2027",
     "pageUrl": "https://www.predictz.com/predictions/tomorrow/",
-    "count": 65,
+    "count": 82,
     "tips": [
       {
-        "id": "1196933",
+        "id": "1196935",
         "day": "tomorrow",
         "date": "2027-01-03",
         "league": "England Premier League",
-        "homeTeam": "Brighton",
-        "awayTeam": "Man Utd",
-        "match": "Brighton v Man Utd",
-        "prediction": "Home 3-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "W",
-          "W",
-          "W",
-          "D"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "L",
-          "W",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/premier-league/1196933/"
-      },
-      {
-        "id": "1196937",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England Premier League",
-        "homeTeam": "Arsenal",
-        "awayTeam": "Ipswich",
-        "match": "Arsenal v Ipswich",
-        "prediction": "Home 4-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "W",
-          "W",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "L",
-          "L",
-          "D",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/premier-league/1196937/"
-      },
-      {
-        "id": "1196939",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England Premier League",
-        "homeTeam": "Brentford",
-        "awayTeam": "Crystal Palace",
-        "match": "Brentford v Crystal Palace",
-        "prediction": "Home 3-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "W",
-          "L",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "D",
-          "W",
-          "D",
-          "D",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/premier-league/1196939/"
-      },
-      {
-        "id": "1196938",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England Premier League",
-        "homeTeam": "Liverpool",
-        "awayTeam": "Coventry",
-        "match": "Liverpool v Coventry",
-        "prediction": "Home 3-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "D",
-          "W",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "L",
-          "D",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/premier-league/1196938/"
-      },
-      {
-        "id": "1196931",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England Premier League",
-        "homeTeam": "Nottingham Forest",
-        "awayTeam": "Fulham",
-        "match": "Nottingham Forest v Fulham",
-        "prediction": "Home 1-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "D",
-          "W",
-          "L",
-          "D"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/premier-league/1196931/"
-      },
-      {
-        "id": "1196936",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England Premier League",
-        "homeTeam": "Sunderland",
-        "awayTeam": "Hull",
-        "match": "Sunderland v Hull",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": "100",
-          "draw": "225",
-          "away": "300"
-        },
-        "homeForm": [
-          "W",
-          "D",
-          "D",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "L",
-          "D",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/premier-league/1196936/"
-      },
-      {
-        "id": "1196940",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England Premier League",
-        "homeTeam": "Bournemouth",
-        "awayTeam": "Aston Villa",
-        "match": "Bournemouth v Aston Villa",
-        "prediction": "Away 0-3",
-        "predictionSide": "away",
-        "odds": {
-          "home": "120",
-          "draw": "280",
-          "away": "200"
-        },
-        "homeForm": [
-          "L",
-          "L",
-          "D",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "D",
-          "W",
-          "W",
-          "W",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/premier-league/1196940/"
-      },
-      {
-        "id": "1200664",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England League One",
-        "homeTeam": "Cambridge Utd",
-        "awayTeam": "Mansfield",
-        "match": "Cambridge Utd v Mansfield",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": "115",
-          "draw": "240",
-          "away": "210"
-        },
-        "homeForm": [
-          "W",
-          "L",
-          "W",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "D",
-          "D",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/league-one/1200664/"
-      },
-      {
-        "id": "1200666",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England League One",
-        "homeTeam": "Plymouth",
-        "awayTeam": "Luton",
-        "match": "Plymouth v Luton",
+        "homeTeam": "Chelsea",
+        "awayTeam": "Newcastle",
+        "match": "Chelsea v Newcastle",
         "prediction": "Draw 2-2",
         "predictionSide": "draw",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.75",
+          "draw": "4.10",
+          "away": "4.10"
         },
         "homeForm": [
+          "W",
           "D",
           "L",
-          "D",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "D",
           "W",
           "W"
         ],
-        "url": "https://www.predictz.com/predictions/england/league-one/1200666/"
-      },
-      {
-        "id": "1200658",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England League One",
-        "homeTeam": "Stockport",
-        "awayTeam": "Burton Albion",
-        "match": "Stockport v Burton Albion",
-        "prediction": "Home 2-1",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "D",
+        "awayForm": [
+          "L",
           "W",
           "W",
+          "L",
           "D"
         ],
-        "awayForm": [
-          "D",
-          "L",
-          "W",
-          "D",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/league-one/1200658/"
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196935/"
       },
       {
-        "id": "1201212",
+        "id": "1196932",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "England League Two",
-        "homeTeam": "Gillingham",
-        "awayTeam": "Exeter",
-        "match": "Gillingham v Exeter",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": "115",
-          "draw": "230",
-          "away": "220"
-        },
-        "homeForm": [
-          "W",
-          "L",
-          "W",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "W",
-          "D",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/league-two/1201212/"
-      },
-      {
-        "id": "1201216",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England League Two",
-        "homeTeam": "Northampton",
-        "awayTeam": "Bristol Rovers",
-        "match": "Northampton v Bristol Rovers",
-        "prediction": "Draw 0-0",
-        "predictionSide": "draw",
-        "odds": {
-          "home": "155",
-          "draw": "225",
-          "away": "157"
-        },
-        "homeForm": [
-          "L",
-          "L",
-          "D",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/league-two/1201216/"
-      },
-      {
-        "id": "1209591",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Wealdstone",
-        "awayTeam": "Aldershot",
-        "match": "Wealdstone v Aldershot",
+        "league": "England Premier League",
+        "homeTeam": "Man City",
+        "awayTeam": "Tottenham",
+        "match": "Man City v Tottenham",
         "prediction": "Home 2-0",
         "predictionSide": "home",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "D",
-          "D",
-          "D",
-          "D"
-        ],
-        "awayForm": [
-          "L",
-          "W",
-          "L",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209591/"
-      },
-      {
-        "id": "1209594",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "AFC Fylde",
-        "awayTeam": "Boreham Wood",
-        "match": "AFC Fylde v Boreham Wood",
-        "prediction": "Draw 2-2",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "L",
-          "W",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "L",
-          "D",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209594/"
-      },
-      {
-        "id": "1209588",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Altrincham",
-        "awayTeam": "Yeovil",
-        "match": "Altrincham v Yeovil",
-        "prediction": "Away 1-2",
-        "predictionSide": "away",
-        "odds": {
-          "home": "110",
-          "draw": "260",
-          "away": "200"
+          "home": "1.67",
+          "draw": "4.10",
+          "away": "4.75"
         },
         "homeForm": [
           "D",
-          "L",
+          "D",
           "W",
           "W",
           "D"
         ],
         "awayForm": [
-          "L",
           "D",
-          "W",
-          "W",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209588/"
-      },
-      {
-        "id": "1209589",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Boston Utd",
-        "awayTeam": "Eastleigh",
-        "match": "Boston Utd v Eastleigh",
-        "prediction": "Away 0-1",
-        "predictionSide": "away",
-        "odds": {
-          "home": "125",
-          "draw": "250",
-          "away": "175"
-        },
-        "homeForm": [
           "L",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "awayForm": [
-          "L",
-          "W",
           "L",
           "W",
           "D"
         ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209589/"
+        "url": "https://www.predictz.com/predictions/england/premier-league/1196932/"
       },
       {
-        "id": "1209584",
+        "id": "1195626",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Carlisle",
-        "awayTeam": "Solihull Moors",
-        "match": "Carlisle v Solihull Moors",
-        "prediction": "Home 3-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209584/"
-      },
-      {
-        "id": "1209585",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Halifax",
-        "awayTeam": "Southend",
-        "match": "Halifax v Southend",
+        "league": "Scotland Premiership",
+        "homeTeam": "Rangers",
+        "awayTeam": "Celtic",
+        "match": "Rangers v Celtic",
         "prediction": "Home 3-2",
         "predictionSide": "home",
         "odds": {
-          "home": "150",
-          "draw": "260",
-          "away": "135"
+          "home": "1.71",
+          "draw": "4.00",
+          "away": "4.10"
         },
         "homeForm": [
-          "L",
-          "D",
           "W",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "D",
-          "W",
-          "L",
-          "W",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209585/"
-      },
-      {
-        "id": "1209592",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Sutton Utd",
-        "awayTeam": "Harrogate Town",
-        "match": "Sutton Utd v Harrogate Town",
-        "prediction": "Away 0-1",
-        "predictionSide": "away",
-        "odds": {
-          "home": "210",
-          "draw": "240",
-          "away": "110"
-        },
-        "homeForm": [
-          "L",
-          "D",
-          "L",
-          "L",
-          "L"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "D",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209592/"
-      },
-      {
-        "id": "1209587",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Tamworth",
-        "awayTeam": "Gateshead",
-        "match": "Tamworth v Gateshead",
-        "prediction": "Home 1-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "L",
-          "D",
-          "L",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "L",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209587/"
-      },
-      {
-        "id": "1209590",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Woking",
-        "awayTeam": "Scunthorpe",
-        "match": "Woking v Scunthorpe",
-        "prediction": "Home 2-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
           "W",
           "W",
           "W",
@@ -661,1263 +103,1418 @@
         ],
         "awayForm": [
           "W",
-          "L",
-          "D",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209590/"
-      },
-      {
-        "id": "1209595",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League",
-        "homeTeam": "Worthing",
-        "awayTeam": "Kidderminster",
-        "match": "Worthing v Kidderminster",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
           "W",
-          "L",
-          "W",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "W",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league/1209595/"
-      },
-      {
-        "id": "1210533",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Bedford Town",
-        "awayTeam": "Brackley Town",
-        "match": "Bedford Town v Brackley Town",
-        "prediction": "Away 0-1",
-        "predictionSide": "away",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "L",
-          "D",
-          "D",
-          "L"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "W",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210533/"
-      },
-      {
-        "id": "1210539",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Buxton",
-        "awayTeam": "Darlington",
-        "match": "Buxton v Darlington",
-        "prediction": "Draw 2-2",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "W",
-          "W",
-          "D",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "D",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210539/"
-      },
-      {
-        "id": "1210535",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Hednesford Town",
-        "awayTeam": "Macclesfield FC",
-        "match": "Hednesford Town v Macclesfield FC",
-        "prediction": "Home 2-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "W",
-          "W",
-          "W",
-          "D"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "L",
-          "D",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210535/"
-      },
-      {
-        "id": "1210542",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Merthyr Town",
-        "awayTeam": "Harborough Town",
-        "match": "Merthyr Town v Harborough Town",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "L",
-          "D",
-          "L",
-          "L"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "L",
-          "D",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210542/"
-      },
-      {
-        "id": "1210531",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Morecambe",
-        "awayTeam": "Hebburn Town",
-        "match": "Morecambe v Hebburn Town",
-        "prediction": "Home 3-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "W",
-          "W",
-          "D",
-          "D"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210531/"
-      },
-      {
-        "id": "1210538",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Oxford City",
-        "awayTeam": "Kings Lynn",
-        "match": "Oxford City v Kings Lynn",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "D",
-          "L",
-          "W",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210538/"
-      },
-      {
-        "id": "1210540",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Scarborough Athletic",
-        "awayTeam": "Chester",
-        "match": "Scarborough Athletic v Chester",
-        "prediction": "Away 0-3",
-        "predictionSide": "away",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "D",
-          "D",
           "W",
           "D",
           "W"
         ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210540/"
+        "url": "https://www.predictz.com/predictions/scotland/premiership/1195626/"
       },
       {
-        "id": "1210541",
+        "id": "1195629",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "South Shields",
-        "awayTeam": "Radcliffe Borough",
-        "match": "South Shields v Radcliffe Borough",
-        "prediction": "Home 3-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "D",
-          "W",
-          "W",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210541/"
-      },
-      {
-        "id": "1210532",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Southport",
-        "awayTeam": "Chorley",
-        "match": "Southport v Chorley",
-        "prediction": "Away 0-1",
-        "predictionSide": "away",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "D",
-          "L",
-          "D",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "L",
-          "D",
-          "D"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210532/"
-      },
-      {
-        "id": "1210537",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Spalding United",
-        "awayTeam": "Hereford",
-        "match": "Spalding United v Hereford",
-        "prediction": "Draw 2-2",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "D",
-          "L",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210537/"
-      },
-      {
-        "id": "1210536",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Spennymoor Town",
-        "awayTeam": "Worksop Town",
-        "match": "Spennymoor Town v Worksop Town",
+        "league": "Scotland Premiership",
+        "homeTeam": "St Mirren",
+        "awayTeam": "Aberdeen",
+        "match": "St Mirren v Aberdeen",
         "prediction": "Away 0-2",
         "predictionSide": "away",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "2.40",
+          "draw": "3.50",
+          "away": "2.70"
         },
         "homeForm": [
           "L",
-          "L",
+          "W",
           "D",
           "L",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "D",
-          "W",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210536/"
-      },
-      {
-        "id": "1210534",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League North",
-        "homeTeam": "Telford Utd",
-        "awayTeam": "Marine FC",
-        "match": "Telford Utd v Marine FC",
-        "prediction": "Draw 2-2",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "W",
-          "L",
-          "D",
           "L"
         ],
         "awayForm": [
+          "L",
           "D",
           "L",
           "W",
-          "D",
           "D"
         ],
-        "url": "https://www.predictz.com/predictions/england/national-league-north/1210534/"
+        "url": "https://www.predictz.com/predictions/scotland/premiership/1195629/"
       },
       {
-        "id": "1211093",
+        "id": "1202712",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "AFC Totton",
-        "awayTeam": "Truro City",
-        "match": "AFC Totton v Truro City",
-        "prediction": "Away 0-3",
-        "predictionSide": "away",
+        "league": "Spain La Liga",
+        "homeTeam": "Villarreal",
+        "awayTeam": "Sevilla",
+        "match": "Villarreal v Sevilla",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.90",
+          "draw": "3.90",
+          "away": "3.75"
         },
         "homeForm": [
           "L",
           "W",
-          "D",
-          "L",
+          "W",
+          "W",
           "W"
         ],
         "awayForm": [
           "D",
           "W",
           "W",
-          "W",
-          "L"
+          "D",
+          "W"
         ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211093/"
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202712/"
       },
       {
-        "id": "1211086",
+        "id": "1202715",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Billericay Town",
-        "awayTeam": "Folkestone Invicta",
-        "match": "Billericay Town v Folkestone Invicta",
+        "league": "Spain La Liga",
+        "homeTeam": "Real Madrid",
+        "awayTeam": "Getafe",
+        "match": "Real Madrid v Getafe",
         "prediction": "Home 3-0",
         "predictionSide": "home",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.09",
+          "draw": "11.00",
+          "away": "23.00"
         },
         "homeForm": [
+          "L",
           "W",
           "D",
-          "D",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "D",
-          "L",
-          "L",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211086/"
-      },
-      {
-        "id": "1211090",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Braintree Town",
-        "awayTeam": "Ebbsfleet United",
-        "match": "Braintree Town v Ebbsfleet United",
-        "prediction": "Away 0-3",
-        "predictionSide": "away",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "D",
-          "L",
           "W",
           "W"
         ],
         "awayForm": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "L"
+          "L",
+          "D",
+          "L",
+          "L",
+          "W"
         ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211090/"
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202715/"
       },
       {
-        "id": "1211089",
+        "id": "1202716",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Chesham Utd",
-        "awayTeam": "Dorking Wanderers",
-        "match": "Chesham Utd v Dorking Wanderers",
+        "league": "Spain La Liga",
+        "homeTeam": "Malaga",
+        "awayTeam": "Elche",
+        "match": "Malaga v Elche",
         "prediction": "Away 0-2",
         "predictionSide": "away",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "2.50",
+          "draw": "3.40",
+          "away": "2.75"
         },
         "homeForm": [
           "L",
-          "W",
-          "W",
-          "D",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "W",
           "L",
-          "W",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211089/"
-      },
-      {
-        "id": "1211084",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Dagenham and Redbridge",
-        "awayTeam": "Chelmsford City",
-        "match": "Dagenham and Redbridge v Chelmsford City",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "W",
-          "L",
-          "L",
-          "D"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "L",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211084/"
-      },
-      {
-        "id": "1211085",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Dover Athletic",
-        "awayTeam": "Maidstone Utd",
-        "match": "Dover Athletic v Maidstone Utd",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "D",
-          "W",
-          "L",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "D",
-          "W",
-          "D"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211085/"
-      },
-      {
-        "id": "1211094",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Farnham Town",
-        "awayTeam": "Walton and Hersham",
-        "match": "Farnham Town v Walton and Hersham",
-        "prediction": "Home 2-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "W",
           "L",
           "L",
           "L"
         ],
         "awayForm": [
-          "L",
-          "D",
-          "D",
-          "W",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211094/"
-      },
-      {
-        "id": "1211087",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Hampton and Richmond",
-        "awayTeam": "Tonbridge Angels",
-        "match": "Hampton and Richmond v Tonbridge Angels",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
           "D",
           "L",
           "L",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "L",
-          "W",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211087/"
-      },
-      {
-        "id": "1211091",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Horsham",
-        "awayTeam": "Hemel Hempstead",
-        "match": "Horsham v Hemel Hempstead",
-        "prediction": "Home 3-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "L",
-          "W",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "D",
-          "W",
           "D",
           "L"
         ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211091/"
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202716/"
       },
       {
-        "id": "1211088",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Maidenhead Utd",
-        "awayTeam": "Salisbury",
-        "match": "Maidenhead Utd v Salisbury",
-        "prediction": "Away 0-3",
-        "predictionSide": "away",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "L",
-          "W",
-          "L",
-          "L"
-        ],
-        "awayForm": [
-          "D",
-          "D",
-          "L",
-          "W",
-          "D"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211088/"
-      },
-      {
-        "id": "1211083",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Torquay",
-        "awayTeam": "Farnborough Town",
-        "match": "Torquay v Farnborough Town",
-        "prediction": "Home 2-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "W",
-          "L",
-          "W",
-          "D"
-        ],
-        "awayForm": [
-          "L",
-          "D",
-          "L",
-          "W",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211083/"
-      },
-      {
-        "id": "1211092",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "England National League South",
-        "homeTeam": "Weston Super Mare",
-        "awayTeam": "Slough Town",
-        "match": "Weston Super Mare v Slough Town",
-        "prediction": "Home 2-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "D",
-          "W",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "L",
-          "L",
-          "W",
-          "W",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/england/national-league-south/1211092/"
-      },
-      {
-        "id": "1195628",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Scotland Premiership",
-        "homeTeam": "Dundee",
-        "awayTeam": "Dundee Utd",
-        "match": "Dundee v Dundee Utd",
-        "prediction": "Away 0-1",
-        "predictionSide": "away",
-        "odds": {
-          "home": "185",
-          "draw": "260",
-          "away": "120"
-        },
-        "homeForm": [
-          "W",
-          "L",
-          "L",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "W",
-          "W",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/scotland/premiership/1195628/"
-      },
-      {
-        "id": "1195630",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Scotland Premiership",
-        "homeTeam": "Falkirk",
-        "awayTeam": "Hibernian",
-        "match": "Falkirk v Hibernian",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": "210",
-          "draw": "240",
-          "away": "120"
-        },
-        "homeForm": [
-          "L",
-          "D",
-          "D",
-          "L",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "D",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/scotland/premiership/1195630/"
-      },
-      {
-        "id": "1195627",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Scotland Premiership",
-        "homeTeam": "Hearts",
-        "awayTeam": "Kilmarnock",
-        "match": "Hearts v Kilmarnock",
-        "prediction": "Home 3-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "W",
-          "L",
-          "W",
-          "D"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "L",
-          "L",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/scotland/premiership/1195627/"
-      },
-      {
-        "id": "1195625",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Scotland Premiership",
-        "homeTeam": "Motherwell",
-        "awayTeam": "St Johnstone",
-        "match": "Motherwell v St Johnstone",
-        "prediction": "Draw 1-1",
-        "predictionSide": "draw",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "L",
-          "W",
-          "D",
-          "D"
-        ],
-        "awayForm": [
-          "L",
-          "L",
-          "D",
-          "L",
-          "D"
-        ],
-        "url": "https://www.predictz.com/predictions/scotland/premiership/1195625/"
-      },
-      {
-        "id": "1202711",
+        "id": "1202717",
         "day": "tomorrow",
         "date": "2027-01-03",
         "league": "Spain La Liga",
-        "homeTeam": "Rayo Vallecano",
-        "awayTeam": "Atletico Madrid",
-        "match": "Rayo Vallecano v Atletico Madrid",
-        "prediction": "Away 1-2",
-        "predictionSide": "away",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "W",
-          "W",
-          "L",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "L",
-          "L",
-          "D",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/spain/la-liga/1202711/"
-      },
-      {
-        "id": "1202718",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Spain La Liga",
-        "homeTeam": "Levante",
-        "awayTeam": "Valencia",
-        "match": "Levante v Valencia",
-        "prediction": "Away 0-1",
-        "predictionSide": "away",
-        "odds": {
-          "home": "162",
-          "draw": "225",
-          "away": "170"
-        },
-        "homeForm": [
-          "D",
-          "L",
-          "L",
-          "D",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "W",
-          "D",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/spain/la-liga/1202718/"
-      },
-      {
-        "id": "1202714",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Spain La Liga",
-        "homeTeam": "Real Sociedad",
-        "awayTeam": "Osasuna",
-        "match": "Real Sociedad v Osasuna",
-        "prediction": "Home 2-0",
-        "predictionSide": "home",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "L",
-          "L",
-          "L",
-          "W",
-          "L"
-        ],
-        "awayForm": [
-          "W",
-          "D",
-          "W",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/spain/la-liga/1202714/"
-      },
-      {
-        "id": "1202709",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Spain La Liga",
-        "homeTeam": "Espanyol",
-        "awayTeam": "Barcelona",
-        "match": "Espanyol v Barcelona",
-        "prediction": "Away 0-3",
-        "predictionSide": "away",
-        "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
-        },
-        "homeForm": [
-          "W",
-          "D",
-          "D",
-          "D",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "W",
-          "W",
-          "W"
-        ],
-        "url": "https://www.predictz.com/predictions/spain/la-liga/1202709/"
-      },
-      {
-        "id": "1191493",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Italy Serie A",
-        "homeTeam": "Cagliari",
-        "awayTeam": "Genoa",
-        "match": "Cagliari v Genoa",
+        "homeTeam": "Racing Santander",
+        "awayTeam": "Athletic Bilbao",
+        "match": "Racing Santander v Athletic Bilbao",
         "prediction": "Draw 0-0",
         "predictionSide": "draw",
         "odds": {
-          "home": "170",
-          "draw": "200",
-          "away": "187"
+          "home": "4.50",
+          "draw": "4.10",
+          "away": "1.70"
         },
         "homeForm": [
-          "L",
-          "L",
+          "W",
+          "W",
           "L",
           "D",
           "L"
         ],
         "awayForm": [
-          "W",
           "L",
-          "D",
-          "L",
-          "L"
-        ],
-        "url": "https://www.predictz.com/predictions/italy/serie-a/1191493/"
-      },
-      {
-        "id": "1191487",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "Italy Serie A",
-        "homeTeam": "Fiorentina",
-        "awayTeam": "Lazio",
-        "match": "Fiorentina v Lazio",
-        "prediction": "Away 0-2",
-        "predictionSide": "away",
-        "odds": {
-          "home": "240",
-          "draw": "280",
-          "away": "100"
-        },
-        "homeForm": [
-          "L",
-          "L",
-          "W",
-          "L",
-          "L"
-        ],
-        "awayForm": [
-          "W",
           "W",
           "D",
-          "W",
+          "D",
           "W"
         ],
-        "url": "https://www.predictz.com/predictions/italy/serie-a/1191487/"
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202717/"
       },
       {
-        "id": "1191489",
+        "id": "1202713",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "Italy Serie A",
-        "homeTeam": "Torino",
-        "awayTeam": "Venezia",
-        "match": "Torino v Venezia",
+        "league": "Spain La Liga",
+        "homeTeam": "Celta Vigo",
+        "awayTeam": "Deportivo La Coruna",
+        "match": "Celta Vigo v Deportivo La Coruna",
         "prediction": "Home 1-0",
         "predictionSide": "home",
         "odds": {
-          "home": "125",
-          "draw": "225",
-          "away": "230"
+          "home": "1.91",
+          "draw": "3.40",
+          "away": "4.20"
         },
         "homeForm": [
           "L",
           "L",
+          "L",
           "D",
-          "D",
-          "W"
+          "L"
         ],
         "awayForm": [
           "L",
-          "D",
+          "L",
           "W",
           "D",
           "L"
         ],
-        "url": "https://www.predictz.com/predictions/italy/serie-a/1191489/"
+        "url": "https://www.predictz.com/predictions/spain/la-liga/1202713/"
       },
       {
-        "id": "1191491",
+        "id": "1203594",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "Italy Serie A",
-        "homeTeam": "Roma",
-        "awayTeam": "Frosinone",
-        "match": "Roma v Frosinone",
-        "prediction": "Home 3-0",
+        "league": "Spain Segunda Division",
+        "homeTeam": "Cordoba",
+        "awayTeam": "FC Andorra",
+        "match": "Cordoba v FC Andorra",
+        "prediction": "Home 3-1",
         "predictionSide": "home",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.86",
+          "draw": "3.60",
+          "away": "3.90"
         },
         "homeForm": [
           "W",
           "W",
+          "W",
           "L",
-          "L",
-          "L"
+          "D"
         ],
         "awayForm": [
           "L",
           "W",
-          "D",
           "W",
-          "L"
+          "W",
+          "W"
         ],
-        "url": "https://www.predictz.com/predictions/italy/serie-a/1191491/"
+        "url": "https://www.predictz.com/predictions/spain/segunda-division/1203594/"
       },
       {
-        "id": "1191494",
+        "id": "1203596",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "Italy Serie A",
-        "homeTeam": "Monza",
-        "awayTeam": "AC Milan",
-        "match": "Monza v AC Milan",
+        "league": "Spain Segunda Division",
+        "homeTeam": "Cadiz",
+        "awayTeam": "Albacete",
+        "match": "Cadiz v Albacete",
         "prediction": "Away 0-1",
         "predictionSide": "away",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "2.57",
+          "draw": "3.30",
+          "away": "2.57"
         },
         "homeForm": [
           "W",
           "L",
-          "W",
-          "W",
-          "W"
-        ],
-        "awayForm": [
-          "W",
-          "W",
-          "W",
+          "L",
           "D",
-          "D"
-        ],
-        "url": "https://www.predictz.com/predictions/italy/serie-a/1191494/"
-      },
-      {
-        "id": "1192679",
-        "day": "tomorrow",
-        "date": "2027-01-03",
-        "league": "France Ligue 1",
-        "homeTeam": "Brestois",
-        "awayTeam": "Marseille",
-        "match": "Brestois v Marseille",
-        "prediction": "Draw 2-2",
-        "predictionSide": "draw",
-        "odds": {
-          "home": "170",
-          "draw": "260",
-          "away": "145"
-        },
-        "homeForm": [
-          "W",
-          "W",
-          "W",
-          "L",
           "L"
         ],
         "awayForm": [
+          "L",
+          "W",
+          "D",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/spain/segunda-division/1203596/"
+      },
+      {
+        "id": "1203597",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Spain Segunda Division",
+        "homeTeam": "Las Palmas",
+        "awayTeam": "Tenerife",
+        "match": "Las Palmas v Tenerife",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "2.10",
+          "draw": "3.30",
+          "away": "3.50"
+        },
+        "homeForm": [
+          "W",
           "W",
           "L",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/spain/segunda-division/1203597/"
+      },
+      {
+        "id": "1203595",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Spain Segunda Division",
+        "homeTeam": "Real Oviedo",
+        "awayTeam": "Castellon",
+        "match": "Real Oviedo v Castellon",
+        "prediction": "Away 1-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "3.75",
+          "draw": "3.50",
+          "away": "1.91"
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "W",
           "W",
           "W",
           "W"
         ],
-        "url": "https://www.predictz.com/predictions/france/ligue-1/1192679/"
+        "url": "https://www.predictz.com/predictions/spain/segunda-division/1203595/"
       },
       {
-        "id": "1192676",
+        "id": "1203590",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "France Ligue 1",
-        "homeTeam": "Lorient",
-        "awayTeam": "Auxerre",
-        "match": "Lorient v Auxerre",
+        "league": "Spain Segunda Division",
+        "homeTeam": "Mallorca",
+        "awayTeam": "Sporting Gijon",
+        "match": "Mallorca v Sporting Gijon",
         "prediction": "Home 1-0",
         "predictionSide": "home",
         "odds": {
-          "home": null,
-          "draw": null,
-          "away": null
+          "home": "1.76",
+          "draw": "3.40",
+          "away": "4.75"
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "D",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/spain/segunda-division/1203590/"
+      },
+      {
+        "id": "1216059",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Cavese",
+        "awayTeam": "Bari",
+        "match": "Cavese v Bari",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.94",
+          "draw": "2.93",
+          "away": "2.52"
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216059/"
+      },
+      {
+        "id": "1216056",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Foggia",
+        "awayTeam": "Crotone",
+        "match": "Foggia v Crotone",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.17",
+          "draw": "3.20",
+          "away": "3.25"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216056/"
+      },
+      {
+        "id": "1216050",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Lumezzane",
+        "awayTeam": "Ospitaletto",
+        "match": "Lumezzane v Ospitaletto",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "3.00",
+          "draw": "3.15",
+          "away": "2.32"
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "W",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216050/"
+      },
+      {
+        "id": "1216048",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Albinoleffe",
+        "awayTeam": "Giana Erminio",
+        "match": "Albinoleffe v Giana Erminio",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.98",
+          "draw": "3.20",
+          "away": "3.80"
         },
         "homeForm": [
           "W",
           "D",
           "L",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216048/"
+      },
+      {
+        "id": "1216068",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Arzignano Valchiampo",
+        "awayTeam": "Calcio Lecco",
+        "match": "Arzignano Valchiampo v Calcio Lecco",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "2.68",
+          "draw": "3.05",
+          "away": "2.62"
+        },
+        "homeForm": [
+          "L",
           "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216068/"
+      },
+      {
+        "id": "1218238",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Atalanta BC U23",
+        "awayTeam": "Vado",
+        "match": "Atalanta BC U23 v Vado",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.58",
+          "draw": "3.95",
+          "away": "5.10"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "D",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1218238/"
+      },
+      {
+        "id": "1218237",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Dolomiti Bellunesi",
+        "awayTeam": "Folgore Caratese",
+        "match": "Dolomiti Bellunesi v Folgore Caratese",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.68",
+          "draw": "2.98",
+          "away": "2.68"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "D",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1218237/"
+      },
+      {
+        "id": "1216054",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Gubbio",
+        "awayTeam": "Monterosi",
+        "match": "Gubbio v Monterosi",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": "2.96",
+          "draw": "3.20",
+          "away": "2.32"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216054/"
+      },
+      {
+        "id": "1216071",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Inter Milan U23",
+        "awayTeam": "Catania",
+        "match": "Inter Milan U23 v Catania",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.70",
+          "draw": "3.20",
+          "away": "2.50"
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216071/"
+      },
+      {
+        "id": "1216070",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "AC Carpi",
+        "awayTeam": "Union Brescia",
+        "match": "AC Carpi v Union Brescia",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "5.00",
+          "draw": "3.75",
+          "away": "1.63"
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "D",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216070/"
+      },
+      {
+        "id": "1218236",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Desenzano",
+        "awayTeam": "Pro Vercelli",
+        "match": "Desenzano v Pro Vercelli",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.23",
+          "draw": "3.10",
+          "away": "3.20"
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "D",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "D",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1218236/"
+      },
+      {
+        "id": "1216066",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Pergolettese",
+        "awayTeam": "Cittadella",
+        "match": "Pergolettese v Cittadella",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "4.45",
+          "draw": "3.30",
+          "away": "1.80"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "D",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "D",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216066/"
+      },
+      {
+        "id": "1216058",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Ravenna",
+        "awayTeam": "Reggiana",
+        "match": "Ravenna v Reggiana",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.47",
+          "draw": "4.15",
+          "away": "6.30"
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "D",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216058/"
+      },
+      {
+        "id": "1216064",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Renate",
+        "awayTeam": "Alcione Milano",
+        "match": "Renate v Alcione Milano",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.88",
+          "draw": "3.30",
+          "away": "4.00"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "D",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216064/"
+      },
+      {
+        "id": "1216057",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie C",
+        "homeTeam": "Treviso",
+        "awayTeam": "Trento",
+        "match": "Treviso v Trento",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.84",
+          "draw": "3.10",
+          "away": "2.46"
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-c/1216057/"
+      },
+      {
+        "id": "1191490",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie A",
+        "homeTeam": "Inter Milan",
+        "awayTeam": "Sassuolo",
+        "match": "Inter Milan v Sassuolo",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.22",
+          "draw": "7.00",
+          "away": "11.00"
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "D",
+          "D",
           "W"
         ],
         "awayForm": [
           "L",
           "D",
           "L",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-a/1191490/"
+      },
+      {
+        "id": "1191492",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie A",
+        "homeTeam": "Como",
+        "awayTeam": "Lecce",
+        "match": "Como v Lecce",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.25",
+          "draw": "6.00",
+          "away": "11.00"
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-a/1191492/"
+      },
+      {
+        "id": "1191488",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie A",
+        "homeTeam": "Udinese",
+        "awayTeam": "Atalanta",
+        "match": "Udinese v Atalanta",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "3.50",
+          "draw": "3.50",
+          "away": "2.05"
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-a/1191488/"
+      },
+      {
+        "id": "1191486",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie A",
+        "homeTeam": "Parma",
+        "awayTeam": "Napoli",
+        "match": "Parma v Napoli",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": "7.50",
+          "draw": "4.75",
+          "away": "1.42"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "L",
           "D",
           "D"
         ],
-        "url": "https://www.predictz.com/predictions/france/ligue-1/1192676/"
+        "url": "https://www.predictz.com/predictions/italy/serie-a/1191486/"
       },
       {
-        "id": "1192675",
+        "id": "1191485",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Italy Serie A",
+        "homeTeam": "Bologna",
+        "awayTeam": "Juventus",
+        "match": "Bologna v Juventus",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "4.10",
+          "draw": "3.40",
+          "away": "2.00"
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/italy/serie-a/1191485/"
+      },
+      {
+        "id": "1192677",
         "day": "tomorrow",
         "date": "2027-01-03",
         "league": "France Ligue 1",
-        "homeTeam": "Monaco",
-        "awayTeam": "Nice",
-        "match": "Monaco v Nice",
-        "prediction": "Home 2-1",
+        "homeTeam": "Le Mans",
+        "awayTeam": "Lyon",
+        "match": "Le Mans v Lyon",
+        "prediction": "Home 1-0",
         "predictionSide": "home",
+        "odds": {
+          "home": "4.10",
+          "draw": "3.40",
+          "away": "1.95"
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192677/"
+      },
+      {
+        "id": "1192672",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "France Ligue 1",
+        "homeTeam": "Lille",
+        "awayTeam": "Strasbourg",
+        "match": "Lille v Strasbourg",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.85",
+          "draw": "3.40",
+          "away": "4.33"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192672/"
+      },
+      {
+        "id": "1192680",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "France Ligue 1",
+        "homeTeam": "Paris",
+        "awayTeam": "Le Havre",
+        "match": "Paris v Le Havre",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.33",
+          "draw": "5.25",
+          "away": "9.00"
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "L",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192680/"
+      },
+      {
+        "id": "1192673",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "France Ligue 1",
+        "homeTeam": "Lens",
+        "awayTeam": "PSG",
+        "match": "Lens v PSG",
+        "prediction": "Away 1-3",
+        "predictionSide": "away",
+        "odds": {
+          "home": "5.25",
+          "draw": "4.20",
+          "away": "1.57"
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/france/ligue-1/1192673/"
+      },
+      {
+        "id": "1214589",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Cyprus First Division",
+        "homeTeam": "Omonia Aradippou",
+        "awayTeam": "Karmiotissa",
+        "match": "Omonia Aradippou v Karmiotissa",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.86",
+          "draw": "3.50",
+          "away": "3.90"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/cyprus/first-division/1214589/"
+      },
+      {
+        "id": "1214591",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Cyprus First Division",
+        "homeTeam": "ALS Omonia",
+        "awayTeam": "Olympiakos Nicosia",
+        "match": "ALS Omonia v Olympiakos Nicosia",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": "3.45",
+          "draw": "3.55",
+          "away": "1.97"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/cyprus/first-division/1214591/"
+      },
+      {
+        "id": "1214588",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Cyprus First Division",
+        "homeTeam": "Apollon Limassol",
+        "awayTeam": "Omonia Nicosia",
+        "match": "Apollon Limassol v Omonia Nicosia",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "3.75",
+          "draw": "3.60",
+          "away": "1.86"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/cyprus/first-division/1214588/"
+      },
+      {
+        "id": "1204385",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Portugal Primeira Liga",
+        "homeTeam": "Moreirense",
+        "awayTeam": "Academico Viseu",
+        "match": "Moreirense v Academico Viseu",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "2.55",
+          "draw": "3.25",
+          "away": "2.65"
+        },
+        "homeForm": [
+          "L",
+          "L",
+          "L",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/portugal/primeira-liga/1204385/"
+      },
+      {
+        "id": "1204382",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Portugal Primeira Liga",
+        "homeTeam": "Guimaraes",
+        "awayTeam": "Rio Ave",
+        "match": "Guimaraes v Rio Ave",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.49",
+          "draw": "4.00",
+          "away": "6.00"
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "D",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "D",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/portugal/primeira-liga/1204382/"
+      },
+      {
+        "id": "1204647",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Portugal Liga Portugal 2",
+        "homeTeam": "FC Porto II",
+        "awayTeam": "Torreense",
+        "match": "FC Porto II v Torreense",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "3.50",
+          "draw": "3.30",
+          "away": "1.90"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "D",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/portugal/liga-portugal-2/1204647/"
+      },
+      {
+        "id": "1228157",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Costa Rica Primera Division Playoffs",
+        "homeTeam": "Saprissa",
+        "awayTeam": "Cartagines",
+        "match": "Saprissa v Cartagines",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.80",
+          "draw": "3.30",
+          "away": "3.90"
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "L",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/costa-rica/rica-primera-division-playoffs/1228157/"
+      },
+      {
+        "id": "1217462",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Hong Kong Premier League",
+        "homeTeam": "Hong Kong FC",
+        "awayTeam": "Southern District RSA",
+        "match": "Hong Kong FC v Southern District RSA",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "3.35",
+          "draw": "3.80",
+          "away": "1.87"
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "D",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "D",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/hong-kong/premier-league/1217462/"
+      },
+      {
+        "id": "1224033",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "India Super League",
+        "homeTeam": "East Bengal",
+        "awayTeam": "Odisha",
+        "match": "East Bengal v Odisha",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.42",
+          "draw": "4.00",
+          "away": "6.00"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/india/super-league/1224033/"
+      },
+      {
+        "id": "1224034",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "India Super League",
+        "homeTeam": "Bengaluru",
+        "awayTeam": "Kerala Blasters",
+        "match": "Bengaluru v Kerala Blasters",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.57",
+          "draw": "3.60",
+          "away": "5.00"
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/india/super-league/1224034/"
+      },
+      {
+        "id": "1225202",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "India I League",
+        "homeTeam": "Bengaluru United",
+        "awayTeam": "Gokulam Kerala",
+        "match": "Bengaluru United v Gokulam Kerala",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
         "odds": {
           "home": null,
           "draw": null,
@@ -1926,27 +1523,58 @@
         "homeForm": [
           "D",
           "D",
-          "W",
+          "D",
           "W",
           "L"
         ],
         "awayForm": [
           "W",
           "L",
-          "W",
           "L",
-          "L"
+          "W",
+          "D"
         ],
-        "url": "https://www.predictz.com/predictions/france/ligue-1/1192675/"
+        "url": "https://www.predictz.com/predictions/india/i-league/1225202/"
       },
       {
-        "id": "1192678",
+        "id": "1225201",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "France Ligue 1",
-        "homeTeam": "Toulouse",
-        "awayTeam": "Angers",
-        "match": "Toulouse v Angers",
+        "league": "India I League",
+        "homeTeam": "Sreenidi Deccan",
+        "awayTeam": "Samaleswari",
+        "match": "Sreenidi Deccan v Samaleswari",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "D",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/india/i-league/1225201/"
+      },
+      {
+        "id": "1213582",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Malaysia Super League",
+        "homeTeam": "DPMM FC",
+        "awayTeam": "Penang",
+        "match": "DPMM FC v Penang",
         "prediction": "Home 3-0",
         "predictionSide": "home",
         "odds": {
@@ -1956,10 +1584,41 @@
         },
         "homeForm": [
           "W",
+          "W",
           "D",
           "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "L",
           "L",
           "D"
+        ],
+        "url": "https://www.predictz.com/predictions/malaysia/super-league/1213582/"
+      },
+      {
+        "id": "1213583",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Malaysia Super League",
+        "homeTeam": "Kuala Lumpur",
+        "awayTeam": "Negeri Sembilan",
+        "match": "Kuala Lumpur v Negeri Sembilan",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.88",
+          "draw": "3.75",
+          "away": "3.50"
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "L",
+          "W",
+          "L"
         ],
         "awayForm": [
           "L",
@@ -1968,47 +1627,78 @@
           "L",
           "W"
         ],
-        "url": "https://www.predictz.com/predictions/france/ligue-1/1192678/"
+        "url": "https://www.predictz.com/predictions/malaysia/super-league/1213583/"
       },
       {
-        "id": "1192674",
+        "id": "1230889",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "France Ligue 1",
-        "homeTeam": "Troyes",
-        "awayTeam": "Rennes",
-        "match": "Troyes v Rennes",
-        "prediction": "Home 2-1",
-        "predictionSide": "home",
+        "league": "Oman Professional League",
+        "homeTeam": "Al Shabab",
+        "awayTeam": "Al Nasr",
+        "match": "Al Shabab v Al Nasr",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
         "odds": {
           "home": null,
           "draw": null,
           "away": null
         },
         "homeForm": [
-          "L",
           "W",
           "L",
-          "L",
-          "W"
+          "W",
+          "W",
+          "L"
         ],
         "awayForm": [
           "L",
+          "W",
           "D",
-          "L",
           "W",
           "W"
         ],
-        "url": "https://www.predictz.com/predictions/france/ligue-1/1192674/"
+        "url": "https://www.predictz.com/predictions/oman/professional-league/1230889/"
       },
       {
-        "id": "1204389",
+        "id": "1230890",
         "day": "tomorrow",
         "date": "2027-01-03",
-        "league": "Portugal Primeira Liga",
-        "homeTeam": "Sporting Lisbon",
-        "awayTeam": "Santa Clara",
-        "match": "Sporting Lisbon v Santa Clara",
+        "league": "Oman Professional League",
+        "homeTeam": "Bahla Club",
+        "awayTeam": "Al Nahda",
+        "match": "Bahla Club v Al Nahda",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "L",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/oman/professional-league/1230890/"
+      },
+      {
+        "id": "1230891",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Oman Professional League",
+        "homeTeam": "Al Seeb",
+        "awayTeam": "Oman Club",
+        "match": "Al Seeb v Oman Club",
         "prediction": "Home 2-0",
         "predictionSide": "home",
         "odds": {
@@ -2017,11 +1707,662 @@
           "away": null
         },
         "homeForm": [
+          "W",
+          "D",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/oman/professional-league/1230891/"
+      },
+      {
+        "id": "1222261",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Thailand League 1",
+        "homeTeam": "BG Pathum United",
+        "awayTeam": "Ratchaburi",
+        "match": "BG Pathum United v Ratchaburi",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.90",
+          "draw": "3.15",
+          "away": "2.30"
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
           "L",
           "W",
           "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/thailand/league-1/1222261/"
+      },
+      {
+        "id": "1224144",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "United Arab Emirates Pro League",
+        "homeTeam": "Al Khaleej Khor Fakkan",
+        "awayTeam": "Al Ittihad Kalba",
+        "match": "Al Khaleej Khor Fakkan v Al Ittihad Kalba",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "2.80",
+          "draw": "3.35",
+          "away": "2.35"
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "W",
+          "D",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/uae/pro-league/1224144/"
+      },
+      {
+        "id": "1224148",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "United Arab Emirates Pro League",
+        "homeTeam": "Baniyas",
+        "awayTeam": "Al Sharjah",
+        "match": "Baniyas v Al Sharjah",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "3.90",
+          "draw": "3.65",
+          "away": "1.83"
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "L",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "D",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/uae/pro-league/1224148/"
+      },
+      {
+        "id": "1224143",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "United Arab Emirates Pro League",
+        "homeTeam": "Al Wahda",
+        "awayTeam": "Al Jazira",
+        "match": "Al Wahda v Al Jazira",
+        "prediction": "Away 0-2",
+        "predictionSide": "away",
+        "odds": {
+          "home": "3.80",
+          "draw": "3.70",
+          "away": "1.83"
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/uae/pro-league/1224143/"
+      },
+      {
+        "id": "1224145",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "United Arab Emirates Pro League",
+        "homeTeam": "Hatta",
+        "awayTeam": "Shabab Al Ahli Dubai",
+        "match": "Hatta v Shabab Al Ahli Dubai",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": "5.80",
+          "draw": "4.80",
+          "away": "1.43"
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
           "W",
           "L"
+        ],
+        "awayForm": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/uae/pro-league/1224145/"
+      },
+      {
+        "id": "1212242",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Australia A League",
+        "homeTeam": "Melbourne Victory",
+        "awayTeam": "Perth Glory",
+        "match": "Melbourne Victory v Perth Glory",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.68",
+          "draw": "3.80",
+          "away": "4.50"
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "W",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/australia/a-league/1212242/"
+      },
+      {
+        "id": "1223826",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Algeria Ligue 1",
+        "homeTeam": "Khenchela",
+        "awayTeam": "JS El Biar",
+        "match": "Khenchela v JS El Biar",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "L",
+          "D",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/algeria/ligue-1/1223826/"
+      },
+      {
+        "id": "1223828",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Algeria Ligue 1",
+        "homeTeam": "Chlef",
+        "awayTeam": "JS Saoura",
+        "match": "Chlef v JS Saoura",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/algeria/ligue-1/1223828/"
+      },
+      {
+        "id": "1223829",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Algeria Ligue 1",
+        "homeTeam": "CR Temouchent",
+        "awayTeam": "Ben Aknoun",
+        "match": "CR Temouchent v Ben Aknoun",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/algeria/ligue-1/1223829/"
+      },
+      {
+        "id": "1223830",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Algeria Ligue 1",
+        "homeTeam": "MC Alger",
+        "awayTeam": "Belouizdad",
+        "match": "MC Alger v Belouizdad",
+        "prediction": "Away 2-3",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "D",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/algeria/ligue-1/1223830/"
+      },
+      {
+        "id": "1222058",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Aduana Stars",
+        "awayTeam": "Debibi United",
+        "match": "Aduana Stars v Debibi United",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222058/"
+      },
+      {
+        "id": "1222057",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Asante Kotoko",
+        "awayTeam": "Basake Holy Stars",
+        "match": "Asante Kotoko v Basake Holy Stars",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "D",
+          "L",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222057/"
+      },
+      {
+        "id": "1222060",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Ashanti Gold",
+        "awayTeam": "Dreams",
+        "match": "Ashanti Gold v Dreams",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222060/"
+      },
+      {
+        "id": "1222059",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Berekum Chelsea",
+        "awayTeam": "Bechem United",
+        "match": "Berekum Chelsea v Bechem United",
+        "prediction": "Draw 1-1",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222059/"
+      },
+      {
+        "id": "1222063",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Karela",
+        "awayTeam": "Bibiani Gold Stars",
+        "match": "Karela v Bibiani Gold Stars",
+        "prediction": "Draw 0-0",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "W",
+          "L",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "D",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222063/"
+      },
+      {
+        "id": "1222062",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Samartex",
+        "awayTeam": "Heart of Lions",
+        "match": "Samartex v Heart of Lions",
+        "prediction": "Home 2-1",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "D",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222062/"
+      },
+      {
+        "id": "1222065",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Swedru All Blacks",
+        "awayTeam": "Vision",
+        "match": "Swedru All Blacks v Vision",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "D",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "D",
+          "W",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222065/"
+      },
+      {
+        "id": "1222064",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Young Apostles",
+        "awayTeam": "Port City",
+        "match": "Young Apostles v Port City",
+        "prediction": "Away 0-1",
+        "predictionSide": "away",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "D",
+          "L",
+          "W",
+          "D"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222064/"
+      },
+      {
+        "id": "1222061",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Ghana Premier League",
+        "homeTeam": "Medeama",
+        "awayTeam": "Hearts of Oak",
+        "match": "Medeama v Hearts of Oak",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "W",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/ghana/premier-league/1222061/"
+      },
+      {
+        "id": "1228145",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Morocco Botola Pro",
+        "homeTeam": "Maghreb Fes",
+        "awayTeam": "Union Touarga",
+        "match": "Maghreb Fes v Union Touarga",
+        "prediction": "Home 1-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.53",
+          "draw": "3.25",
+          "away": "6.50"
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/morocco/botola-pro/1228145/"
+      },
+      {
+        "id": "1228146",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Morocco Botola Pro",
+        "homeTeam": "RSB Berkane",
+        "awayTeam": "Wydad Casablanca",
+        "match": "RSB Berkane v Wydad Casablanca",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "1.83",
+          "draw": "3.00",
+          "away": "4.20"
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "D",
+          "D",
+          "W"
         ],
         "awayForm": [
           "W",
@@ -2030,9 +2371,195 @@
           "D",
           "W"
         ],
-        "url": "https://www.predictz.com/predictions/portugal/primeira-liga/1204389/"
+        "url": "https://www.predictz.com/predictions/morocco/botola-pro/1228146/"
+      },
+      {
+        "id": "1228147",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Morocco Botola Pro",
+        "homeTeam": "Raja Casablanca",
+        "awayTeam": "Kawkab Marrakech",
+        "match": "Raja Casablanca v Kawkab Marrakech",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": "1.91",
+          "draw": "2.90",
+          "away": "4.00"
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "D"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "W",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/morocco/botola-pro/1228147/"
+      },
+      {
+        "id": "1228148",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Morocco Botola Pro",
+        "homeTeam": "FUS Rabat",
+        "awayTeam": "FAR Rabat",
+        "match": "FUS Rabat v FAR Rabat",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": "3.10",
+          "draw": "2.80",
+          "away": "2.30"
+        },
+        "homeForm": [
+          "D",
+          "D",
+          "W",
+          "D",
+          "L"
+        ],
+        "awayForm": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/morocco/botola-pro/1228148/"
+      },
+      {
+        "id": "1214790",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Tanzania Premier League",
+        "homeTeam": "Young Africans",
+        "awayTeam": "Singida",
+        "match": "Young Africans v Singida",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "awayForm": [
+          "L",
+          "D",
+          "W",
+          "D",
+          "D"
+        ],
+        "url": "https://www.predictz.com/predictions/tanzania/premier-league/1214790/"
+      },
+      {
+        "id": "1214798",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Tanzania Premier League",
+        "homeTeam": "Azam",
+        "awayTeam": "Polisi Tanzania",
+        "match": "Azam v Polisi Tanzania",
+        "prediction": "Home 3-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "L"
+        ],
+        "awayForm": [
+          "W",
+          "L",
+          "L",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/tanzania/premier-league/1214798/"
+      },
+      {
+        "id": "1221052",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Zambia Super League",
+        "homeTeam": "Chirundu United",
+        "awayTeam": "Red Arrows",
+        "match": "Chirundu United v Red Arrows",
+        "prediction": "Draw 2-2",
+        "predictionSide": "draw",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "L",
+          "W",
+          "L",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "W",
+          "W",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/zambia/super-league/1221052/"
+      },
+      {
+        "id": "1221044",
+        "day": "tomorrow",
+        "date": "2027-01-03",
+        "league": "Zambia Super League",
+        "homeTeam": "Zesco United",
+        "awayTeam": "Nkwazi",
+        "match": "Zesco United v Nkwazi",
+        "prediction": "Home 2-0",
+        "predictionSide": "home",
+        "odds": {
+          "home": null,
+          "draw": null,
+          "away": null
+        },
+        "homeForm": [
+          "W",
+          "D",
+          "W",
+          "D",
+          "W"
+        ],
+        "awayForm": [
+          "D",
+          "L",
+          "W",
+          "D",
+          "L"
+        ],
+        "url": "https://www.predictz.com/predictions/zambia/super-league/1221044/"
       }
     ]
   },
-  "count": 65
+  "count": 82
 }
